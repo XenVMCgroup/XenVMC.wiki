@@ -16,17 +16,17 @@
 
  `* `
 
- `* This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public`
+ `* This program is free software; you can redistribute it and/or modify it under the terms of the GNU`
  
- `* License version 2 as published by the Free Software Foundation.`
+ `* General Public License version 2 as published by the Free Software Foundation.`
 
  `*`
 
- `* This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the`
+ `* This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; `
 
- `* implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for`
+ `* without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.`
 
- `* more details`
+ `* See the GNU General Public License for more details`
 
  `*  `
 
